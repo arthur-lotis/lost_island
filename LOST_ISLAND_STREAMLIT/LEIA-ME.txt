@@ -1,0 +1,19 @@
+LOST ISLAND — publicar no Streamlit Community Cloud
+
+Arquivos:
+- app.py: interface web Streamlit e renderizador SVG.
+- LOST_ISLAND_REI_SECRETO.py: motor original do jogo.
+- requirements.txt: dependência.
+
+PUBLICAÇÃO:
+1. Crie um repositório público no GitHub.
+2. Envie os três arquivos para a raiz do repositório.
+3. Acesse https://share.streamlit.io/ e entre com GitHub.
+4. Clique em Create app, selecione o repositório e escolha app.py.
+5. Clique em Deploy.
+
+Execute localmente:
+  pip install -r requirements.txt
+  streamlit run app.py
+
+Observação: o Tkinter foi substituído por um renderizador SVG e controles clicáveis para funcionar no navegador. O jogo mantém a lógica original, mas os movimentos são acionados por clique, não por teclas pressionadas continuamente.
